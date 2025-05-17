@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Kanzariya Collection - Where Precision Meets Prestige</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/TextPlugin.min.js"></script>
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <div class="loader">
+        <div class="loader-content">
+            <h2 class="loader-text">The Kanzariya Collection</h2>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+    
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <h1><span class="accent">T</span>he <span class="accent">K</span>anzariya <span class="accent">C</span>ollection</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#hero" class="nav-link home-link">Home</a></li>
+                    <li><a href="#collection" class="nav-link collection-link">Collection</a></li>
+                    <li><a href="#about" class="nav-link about-link">About</a></li>
+                    <li><a href="#experience" class="nav-link experience-link">Experience</a></li>
+                    <li><a href="#contact" class="nav-link contact-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-bg"></div>
+            <div class="overlay"></div>
+            <div class="hero-content">
+                <h2 class="split-text">Where Precision Meets Prestige</h2>
+                <div class="taglines">
+                    <p class="tagline active">Curated Elegance in Motion</p>
+                    <p class="tagline">Experience the Drive of Royalty</p>
+                    <p class="tagline">Automotive Excellence Redefined</p>
+                </div>
+                <a href="#collection" class="cta-button">
+                    <span>Explore Collection</span>
+                    <span class="btn-ripple"></span>
+                </a>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-arrow"></div>
+            </div>
+            <div class="particles-container" id="particles-js"></div>
+        </section>
+
+        <section id="collection">
+            <div class="section-header">
+                <h2 class="reveal-text">Our <span class="accent">Collection</span></h2>
+                <div class="header-line"></div>
+                <p class="section-description">Discover our exclusive selection of premium automobiles, each representing the pinnacle of engineering excellence and design mastery.</p>
+            </div>
+            <div class="collection-grid">
+                <div class="collection-item">
+                    <div class="item-image" data-img="Flux_Dev_A_luxurious_showroom_spotlighting_a_highend_limiteded_3.jpg">
+                        <div class="overlay"></div>
+                        <div class="item-badge">Exclusive</div>
+                    </div>
+                    <div class="item-content">
+                        <h3>Signature Series</h3>
+                        <p>Experience the epitome of luxury and performance with our flagship collection. Hand-selected for discerning collectors.</p>
+                        <ul class="item-features">
+                            <li>Limited Production Numbers</li>
+                            <li>Bespoke Interior Options</li>
+                            <li>Exclusive Engine Configurations</li>
+                        </ul>
+                        <a href="#" class="item-link">View Details</a>
+                    </div>
+                </div>
+                <div class="collection-item">
+                    <div class="item-image" data-img="Flux_Dev_A_beautifully_restored_classic_car_from_the_Heritage__0.jpg">
+                        <div class="overlay"></div>
+                        <div class="item-badge">Heritage</div>
+                    </div>
+                    <div class="item-content">
+                        <h3>Heritage Line</h3>
+                        <p>Classic designs reimagined for the modern connoisseur. Timeless elegance meets contemporary engineering.</p>
+                        <ul class="item-features">
+                            <li>Restored Classic Models</li>
+                            <li>Period-Correct Details</li>
+                            <li>Modern Reliability Upgrades</li>
+                        </ul>
+                        <a href="#" class="item-link">View Details</a>
+                    </div>
+                </div>
+                <div class="collection-item">
+                    <div class="item-image" data-img="Flux_Dev_An_ultraluxury_Royal_Edition_car_displayed_on_a_rotat_3.jpg">
+                        <div class="overlay"></div>
+                        <div class="item-badge">Limited</div>
+                    </div>
+                    <div class="item-content">
+                        <h3>Royal Edition</h3>
+                        <p>Limited releases featuring exclusive craftsmanship. The ultimate expression of automotive art and performance.</p>
+                        <ul class="item-features">
+                            <li>One-of-One Creations</li>
+                            <li>Precious Metal Accents</li>
+                            <li>Custom Color Schemes</li>
+                        </ul>
+                        <a href="#" class="item-link">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="collection-cta">
+                <p>Our collection is constantly evolving with new acquisitions and limited opportunities</p>
+                <a href="#contact" class="cta-button">
+                    <span>Request Private Catalog</span>
+                    <span class="btn-ripple"></span>
+                </a>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="about-parallax"></div>
+            <div class="glass-container">
+                <div class="section-header">
+                    <h2 class="reveal-text">About <span class="accent">Us</span></h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Founded on principles of excellence and distinction, The Kanzariya Collection represents the pinnacle of automotive luxury. Our curated selection embodies sophistication, performance, and unparalleled attention to detail.</p>
+                        <p>With decades of experience in the luxury automotive industry, we offer discerning clients access to the world's most prestigious vehicles, each meticulously selected to meet our exacting standards.</p>
+                    </div>
+                    <div class="stats-container">
+                        <div class="stat">
+                            <span class="stat-number" data-count="25">0</span>
+                            <span class="stat-label">Years of Excellence</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="500">0</span>
+                            <span class="stat-label">Premium Vehicles</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="98">0</span>
+                            <span class="stat-label">Client Satisfaction %</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <div class="section-header">
+                <h2 class="reveal-text">Experience the <span class="accent">Drive</span></h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="experience-content">
+                <div class="video-container">
+                    <div class="video-placeholder">
+                        <div class="play-button">
+                            <div class="play-icon"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="experience-text">
+                    <p>Every vehicle in The Kanzariya Collection offers more than transportation—it delivers an experience worthy of royalty. From the purr of the engine to the finish of the interior, each detail is crafted for those who demand nothing but excellence.</p>
+                    <a href="#contact" class="cta-button">
+                        <span>Schedule a Private Viewing</span>
+                        <span class="btn-ripple"></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="section-header">
+                <h2 class="reveal-text">Contact <span class="accent">Us</span></h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="contact-container">
+                <form id="contact-form" class="glass-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                        <span class="focus-border"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="focus-border"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <span class="focus-border"></span>
+                    </div>
+                    <button type="submit" class="cta-button">
+                        <span>Send Inquiry</span>
+                        <span class="btn-ripple"></span>
+                    </button>
+                </form>
+                <div class="contact-info glass-card">
+                    <h3>Visit Our <span class="accent">Showroom</span></h3>
+                    <p>By appointment only</p>
+                    <p>Email: <a href="mailto:info@kanzariyacollection.com">info@kanzariyacollection.com</a></p>
+                    <p>Phone: +1 (555) 123-4567</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm3 8h-1.35c-.538 0-.65.221-.65.778v1.222h2l-.209 2h-1.791v7h-3v-7h-2v-2h2v-2.308c0-1.769.931-2.692 3.029-2.692h1.971v3z"/></svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Twitter">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm6.066 9.645c.183 4.04-2.83 8.544-8.164 8.544-1.622 0-3.131-.476-4.402-1.291 1.524.18 3.045-.244 4.252-1.189-1.256-.023-2.317-.854-2.684-1.995.451.086.895.061 1.298-.049-1.381-.278-2.335-1.522-2.304-2.853.388.215.83.344 1.301.359-1.279-.855-1.641-2.544-.889-3.835 1.416 1.738 3.533 2.881 5.92 3.001-.419-1.796.944-3.527 2.799-3.527.825 0 1.572.349 2.096.907.654-.128 1.27-.368 1.824-.697-.215.671-.67 1.233-1.263 1.589.581-.07 1.135-.224 1.649-.453-.384.578-.87 1.084-1.433 1.489z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h3>The <span class="accent">Kanzariya</span> Collection</h3>
+                <p>Where Precision Meets Prestige</p>
+            </div>
+            <div class="footer-nav">
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#collection">Collection</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; <span id="current-year">2023</span> The Kanzariya Collection. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html> 
